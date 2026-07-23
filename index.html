@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Reinterpreting My Sound</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <h1>Reinterpreting My Sound</h1>
+
+        <p class="introduction">
+            The system translates sound data into a visual form.
+            Users can then modify and redefine the system's interpretation.
+        </p>
+
+        <section class="microphone-controls">
+            <button id="start" type="button">
+                Start Microphone
+            </button>
+
+            <button id="stop" type="button">
+                Stop Microphone
+            </button>
+
+            <button id="reset" type="button">
+                Reset Interpretation
+            </button>
+        </section>
+
+        <p id="status">
+            Microphone off
+        </p>
+
+        <div id="visual"></div>
+
+        <section class="info">
+
+            <h2>System Interpretation</h2>
+
+            <p id="systemText">
+                Waiting for sound...
+            </p>
+
+            <h2>Your Interpretation</h2>
+
+            <p id="userText">
+                No changes yet.
+            </p>
+
+        </section>
+
+        <section class="controls">
+
+            <h2>Modify the System Result</h2>
+
+            <div class="control-row">
+                <label for="colour">
+                    Colour
+                </label>
+
+                <input
+                    type="color"
+                    id="colour"
+                    value="#00ffff"
+                >
+            </div>
+
+            <div class="control-row">
+                <label for="shape">
+                    Shape
+                </label>
+
+                <select id="shape">
+                    <option value="circle">
+                        Circle
+                    </option>
+
+                    <option value="line">
+                        Line
+                    </option>
+
+                    <option value="particle">
+                        Particles
+                    </option>
+                </select>
+            </div>
+
+            <div class="control-row">
+                <label for="movement">
+                    Movement
+                </label>
+
+                <select id="movement">
+                    <option value="slow">
+                        Slow
+                    </option>
+
+                    <option value="fast">
+                        Fast
+                    </option>
+
+                    <option value="chaotic">
+                        Chaotic
+                    </option>
+                </select>
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/p5.min.js"></script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/addons/p5.sound.min.js"></script>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
